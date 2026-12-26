@@ -1,6 +1,6 @@
 # Multitask Training
 
-A multitasking training game — test your ability to handle multiple tasks simultaneously.
+A multitasking training game: test your ability to handle multiple tasks simultaneously.
 
 **Live demo:** https://souta-lab.github.io/multitask-training/
 
